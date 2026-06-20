@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Fredoka', sans-serif;
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-body: 'Nunito', sans-serif;
+
+  --color-ink: #2a1a5e;
+  --color-mint: #7ee8c9;
+  --color-blush: #f8b7d8;
+  --color-lilac: #c3b5f5;
+  --color-grape: #7c5cfc;
+  --color-coral: #ff4d6d;
+  --color-sun: #ffd23f;
+  --color-cream: #fff7e6;
+  --color-go: #15c172;
+  --color-stop: #ff3b5c;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: #2a1a5e;
+  background: #fdf6ea;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-tessera {
+  background:
+    radial-gradient(1200px 500px at 12% -8%, #b6f4df 0%, transparent 55%),
+    radial-gradient(900px 500px at 92% 0%, #f9bfe0 0%, transparent 55%),
+    radial-gradient(1000px 600px at 60% 110%, #cdbff7 0%, transparent 55%),
+    linear-gradient(135deg, #8eecd0 0%, #f7c2e2 48%, #c9bdf6 100%);
+}
+
+.card {
+  background: #ffffff;
+  border: 3px solid #2a1a5e;
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 0 rgba(42, 26, 94, 0.18);
+}
+
+.chip {
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.btn {
+  font-family: var(--font-display);
+  font-weight: 700;
+  border: 3px solid #2a1a5e;
+  border-radius: 999px;
+  padding: 0.7rem 1.4rem;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 0 #2a1a5e;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease;
+  font-size: 1.05rem;
+}
+.btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 0 #2a1a5e; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; box-shadow: 4px 4px 0 0 #2a1a5e; transform: none; }
+.btn-primary { background: #ff4d6d; color: white; }
+.btn-go { background: #15c172; color: white; }
+.btn-ghost { background: white; color: #2a1a5e; }
+.btn-sun { background: #ffd23f; color: #2a1a5e; }
+
+.display { font-family: var(--font-display); color: #2a1a5e; line-height: 0.98; }
+
+.redacted {
+  background: repeating-linear-gradient(45deg, #2a1a5e, #2a1a5e 7px, #3b2a73 7px, #3b2a73 14px);
+  color: transparent;
+  border-radius: 6px;
+  user-select: none;
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-14px) rotate(6deg); }
+}
+.floaty { animation: floaty 6s ease-in-out infinite; }
+.floaty-slow { animation: floaty 9s ease-in-out infinite; }
+
+.focus-ring:focus-visible { outline: 4px solid #7c5cfc; outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .floaty, .floaty-slow { animation: none; }
+}

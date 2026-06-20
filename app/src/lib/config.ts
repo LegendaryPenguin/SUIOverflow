@@ -18,6 +18,15 @@ export const LOCALNET: TesseraConfig = {
   walrusAggregator: WALRUS_AGGREGATOR,
 };
 
+// Live public deployment on Sui devnet.
+export const DEVNET: TesseraConfig = {
+  network: 'testnet', // treated like a remote network by the app
+  rpcUrl: 'https://fullnode.devnet.sui.io:443',
+  packageId: '0x0238acdca9e63ee2f64e568ad89cd7b450235da50ab39c0124a9d7892ede737c',
+  walrusPublisher: WALRUS_PUBLISHER,
+  walrusAggregator: WALRUS_AGGREGATOR,
+};
+
 // Filled in once we deploy to testnet for the final submission.
 export const TESTNET: TesseraConfig = {
   network: 'testnet',

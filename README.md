@@ -4,6 +4,10 @@
 
 > Everyone bids in secret. The auctioneer can't peek, can't change a bid, and can't sneak one in late — because the **blockchain** enforces it, not a person you have to trust.
 
+### 🌐 Live on Sui devnet (public, verifiable)
+- **Package:** [`0x0238…737c`](https://suiscan.xyz/devnet/object/0x0238acdca9e63ee2f64e568ad89cd7b450235da50ab39c0124a9d7892ede737c)
+- **A completed auction** (sealed → revealed 62/88 → 88 wins → finalized): [`0xb1ee…ff93`](https://suiscan.xyz/devnet/object/0xb1eef1c284ad47fcf4ba6e5068f45c2d5c4519a3d44978cd4ecbd324f23eff93)
+
 ## The problem (real, and needs a blockchain)
 
 Sealed-bid auctions — procurement, spectrum sales, M&A, art, RFPs — run on *trusting the auctioneer*: not to peek at bids, not to insert a late winning bid, not to let a favourite edit after seeing others, not to drop a bid. This is real, documented, billion-dollar fraud (bid rigging, shill bidding, "last look").

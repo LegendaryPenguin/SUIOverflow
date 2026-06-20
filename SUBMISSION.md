@@ -6,6 +6,10 @@ Sealed-bid auctions nobody can rig — bids are secret, the auctioneer can't pee
 ## Elevator pitch (for the form)
 Sealed-bid auctions (procurement, art, spectrum, M&A) run on trusting the auctioneer not to peek at bids, insert a late winner, or let a favourite edit after seeing others — real, billion-dollar fraud. You can't fix it with a website, because the auctioneer is the adversary and there's no trusted third party. Tessera runs the auction as a commit–reveal scheme on Sui: bidders commit `hash(amount, salt, bidder)` (the amount stays secret), Sui's Clock closes bidding so no one can extend it or bid late, and at reveal the Move contract rejects any bid that doesn't match its sealed commitment. Highest valid bid wins, on-chain. Listings and bid envelopes live on Walrus; the binding commitments, deadlines, and result live on Sui.
 
+## Live on-chain (Sui devnet)
+- Package: https://suiscan.xyz/devnet/object/0x0238acdca9e63ee2f64e568ad89cd7b450235da50ab39c0124a9d7892ede737c
+- Completed auction (sealed → revealed 62/88 → 88 wins → finalized): https://suiscan.xyz/devnet/object/0xb1eef1c284ad47fcf4ba6e5068f45c2d5c4519a3d44978cd4ecbd324f23eff93
+
 ## Track
 Walrus (verifiable off-chain data) — listings/envelopes on Walrus, commitments + result on Sui.
 

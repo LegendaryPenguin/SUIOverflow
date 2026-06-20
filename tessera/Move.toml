@@ -8,6 +8,7 @@ edition = "2024"         # edition = "legacy" to use legacy (pre-2024) Move
 
 [environments]
 localnet = "90b3c284"
+devnet = "5ea2c653"
 
 # Read more about the package management system options:
 # https://docs.sui.io/guides/developer/packages/move-package-management
